@@ -1,0 +1,32 @@
+[
+    {
+        "resource_id": "EC2-001",
+        "predicted_health": "WARNING",
+        "actual_health": "WARNING",
+        "prediction_match": true
+    },
+    {
+        "resource_id": "EC2-002",
+        "predicted_health": "HEALTHY",
+        "actual_health": "HEALTHY",
+        "prediction_match": true
+    },
+    {
+        "resource_id": "S3-001",
+        "predicted_health": "HEALTHY",
+        "actual_health": "HEALTHY",
+        "prediction_match": true
+    },
+    {
+        "resource_id": "DB-001",
+        "predicted_health": "CRITICAL",
+        "actual_health": "CRITICAL",
+        "prediction_match": true
+    },
+    {
+        "resource_id": "EC2-003",
+        "predicted_health": "CRITICAL",
+        "actual_health": "CRITICAL",
+        "prediction_match": true
+    }
+]

@@ -1,0 +1,38 @@
+name: CloudOps Enterprise CI-CD
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout source code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install pyyaml
+
+      - name: Run automated tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Build Product Service Docker image
+        run: docker build -f microservices/Dockerfile.product -t cloudops-product-service:ci ./microservices
+
+      - name: Build API Gateway Docker image
+        run: docker build -f microservices/Dockerfile.gateway -t cloudops-api-gateway:ci ./microservices
+
+      - name: Validate Kubernetes manifests
+        run: |
+          python -c "import yaml; list(yaml.safe_load_all(open('kubernetes/product.yaml')))"
+          python -c "import yaml; list(yaml.safe_load_all(open('kubernetes/gateway.yaml')))"

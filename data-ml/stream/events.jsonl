@@ -1,0 +1,4 @@
+{"event_id": 1, "resource": "EC2-001", "cpu": 75}
+{"event_id": 2, "resource": "EC2-002", "cpu": 35}
+{"event_id": 3, "resource": "DB-001", "cpu": 95}
+{"event_id": 4, "resource": "EC2-003", "cpu": 88}

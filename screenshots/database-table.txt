@@ -1,0 +1,6 @@
+ id |      name      |              description               |  price  |        created_at         |        updated_at
+----+----------------+----------------------------------------+---------+---------------------------+---------------------------
+  1 | Cloud VM       | Virtual machine infrastructure service | 1200.00 | 2026-12-02 23:28:58.10171 | 2026-12-02 23:28:58.10171
+  2 | Cloud Storage  | Scalable object storage service        |  500.00 | 2026-12-02 23:28:58.10171 | 2026-12-02 23:28:58.10171
+  3 | Cloud Database | Managed database service               |  900.00 | 2026-12-02 23:28:58.10171 | 2026-12-02 23:28:58.10171
+(3 rows)

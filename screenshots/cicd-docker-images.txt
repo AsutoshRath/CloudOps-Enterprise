@@ -1,0 +1,2 @@
+cloudops-api-gateway:ci                            814d4e8e8e52        177MB         43.3MB
+cloudops-product-service:ci                        96952046f969        210MB         51.8MB

@@ -1,0 +1,10 @@
+{
+    "DashboardEntries": [
+        {
+            "DashboardName": "CloudOps-Enterprise-Monitoring",
+            "DashboardArn": "arn:aws:cloudwatch::022499026683:dashboard/CloudOps-Enterprise-Monitoring",
+            "LastModified": "2026-12-03T09:26:49+00:00",
+            "Size": 470
+        }
+    ]
+}

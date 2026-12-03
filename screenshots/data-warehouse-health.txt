@@ -1,0 +1,6 @@
+  health  | resource_count
+----------+----------------
+ WARNING  |              1
+ HEALTHY  |              2
+ CRITICAL |              2
+(3 rows)

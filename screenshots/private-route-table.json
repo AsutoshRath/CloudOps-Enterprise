@@ -1,0 +1,35 @@
+{
+    "RouteTables": [
+        {
+            "Associations": [
+                {
+                    "Main": false,
+                    "RouteTableAssociationId": "rtbassoc-0fb8975d2e5a316d0",
+                    "RouteTableId": "rtb-0b9dfc5230537fb4d",
+                    "SubnetId": "subnet-0807f852db16e0e7b",
+                    "AssociationState": {
+                        "State": "associated"
+                    }
+                }
+            ],
+            "PropagatingVgws": [],
+            "RouteTableId": "rtb-0b9dfc5230537fb4d",
+            "Routes": [
+                {
+                    "DestinationCidrBlock": "172.31.0.0/16",
+                    "GatewayId": "local",
+                    "Origin": "CreateRouteTable",
+                    "State": "active"
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "Name",
+                    "Value": "CloudOps-Private-RT"
+                }
+            ],
+            "VpcId": "vpc-06268b24a66d8083f",
+            "OwnerId": "022499026683"
+        }
+    ]
+}

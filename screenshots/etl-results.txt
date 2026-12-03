@@ -1,0 +1,7 @@
+ETL Pipeline Completed Successfully
+Total resources processed: 5
+EC2-001 -> WARNING
+EC2-002 -> HEALTHY
+S3-001 -> HEALTHY
+DB-001 -> CRITICAL
+EC2-003 -> CRITICAL

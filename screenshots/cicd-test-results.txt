@@ -1,0 +1,8 @@
+test_product_has_required_fields (test_product_service.CloudOpsTests.test_product_has_required_fields) ... ok
+test_product_json_structure (test_product_service.CloudOpsTests.test_product_json_structure) ... ok
+test_product_price_is_positive (test_product_service.CloudOpsTests.test_product_price_is_positive) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

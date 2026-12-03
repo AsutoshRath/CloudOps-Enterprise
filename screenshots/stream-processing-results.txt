@@ -1,0 +1,7 @@
+Stream Processing Completed
+Events received: 4
+Events processed: 4
+EC2-001 -> WARNING
+EC2-002 -> NORMAL
+DB-001 -> CRITICAL
+EC2-003 -> CRITICAL

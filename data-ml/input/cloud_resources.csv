@@ -1,0 +1,6 @@
+resource_id,resource_type,cpu_usage,memory_usage,status,cost
+EC2-001,VirtualMachine,75,80,Running,1200
+EC2-002,VirtualMachine,35,45,Running,900
+S3-001,ObjectStorage,20,30,Active,500
+DB-001,Database,90,85,Running,1500
+EC2-003,VirtualMachine,95,92,Running,1800

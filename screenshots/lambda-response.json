@@ -1,0 +1,1 @@
+{"statusCode": 200, "body": "{\"message\": \"CloudOps serverless function executed successfully!\", \"service\": \"AWS Lambda\", \"region\": \"ap-south-1\"}"}

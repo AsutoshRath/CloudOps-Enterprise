@@ -1,0 +1,7 @@
+ML model training completed
+Infrastructure inference completed
+EC2-001 -> WARNING | Match: True
+EC2-002 -> HEALTHY | Match: True
+S3-001 -> HEALTHY | Match: True
+DB-001 -> CRITICAL | Match: True
+EC2-003 -> CRITICAL | Match: True
